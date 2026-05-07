@@ -1,0 +1,52 @@
+{
+    "name": "张三",
+    "skills": [
+        "接口测试",
+        "Selenium",
+        "Python",
+        "自动化测试",
+        "Postman",
+        "SQL",
+        "Git",
+        "Linux",
+        "Jmeter",
+        "测试用例设计",
+        "缺陷管理"
+    ],
+    "years_of_experience": 3.5,
+    "education_level": "本科",
+    "education_major": "计算机科学与技术",
+    "work_experience": [
+        {
+            "company": "某科技有限公司",
+            "position": "中级测试工程师",
+            "duration": "2021.06 - 至今",
+            "description": "负责Web系统和接口的测试工作，参与测试用例设计和自动化测试框架搭建",
+            "projects": [
+                {
+                    "name": "电商平台系统",
+                    "description": "负责电商平台的接口测试和UI自动化测试，使用Selenium和Python编写测试脚本，参与CI/CD流水线搭建",
+                    "technologies": ["Selenium", "Python", "Postman", "MySQL", "Docker"],
+                    "role": "测试负责人",
+                    "duration": "2022.03 - 2023.06"
+                },
+                {
+                    "name": "用户管理系统",
+                    "description": "负责用户模块的API测试和性能测试，使用Jmeter进行压力测试，分析系统性能瓶颈",
+                    "technologies": ["Jmeter", "Postman", "SQL", "Linux"],
+                    "role": "测试工程师",
+                    "duration": "2021.06 - 2022.02"
+                }
+            ]
+        }
+    ],
+    "project_experience": [
+        {
+            "name": "接口自动化测试框架",
+            "description": "基于Python + requests + pytest搭建接口自动化测试框架，支持参数化和数据驱动，集成Allure报告",
+            "technologies": ["Python", "requests", "pytest", "Allure", "Git"],
+            "role": "主要开发者",
+            "duration": "2022.09 - 2023.01"
+        }
+    ]
+}

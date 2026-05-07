@@ -1,0 +1,153 @@
+[
+    {
+        "job_title": "高级自动化测试工程师",
+        "skill_requirements": [
+            "自动化测试",
+            "Selenium",
+            "Appium",
+            "Python",
+            "接口测试",
+            "Postman",
+            "SQL",
+            "Git",
+            "测试脚本开发"
+        ],
+        "mandatory_skills": [
+            "自动化测试",
+            "Python",
+            "接口测试"
+        ],
+        "preferred_skills": [
+            "Selenium",
+            "Appium",
+            "测试脚本开发"
+        ],
+        "experience_requirement": 3.0,
+        "project_keywords": [
+            "电商平台",
+            "自动化框架",
+            "接口自动化",
+            "UI自动化",
+            "CI/CD"
+        ],
+        "education_requirement": "本科",
+        "bonus_items": [
+            "Jmeter",
+            "性能测试",
+            "Docker",
+            "CI/CD",
+            "敏捷开发"
+        ],
+        "responsibility_description": "负责公司产品的自动化测试工作，搭建和维护自动化测试框架，编写测试脚本，参与需求评审和测试计划制定，推动测试效率提升"
+    },
+    {
+        "job_title": "接口测试工程师",
+        "skill_requirements": [
+            "API测试",
+            "Postman",
+            "Python",
+            "数据库",
+            "Git",
+            "Linux",
+            "接口自动化测试"
+        ],
+        "mandatory_skills": [
+            "接口测试",
+            "Postman",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Python",
+            "接口自动化测试"
+        ],
+        "experience_requirement": 2.0,
+        "project_keywords": [
+            "API测试",
+            "后端接口",
+            "微服务",
+            "HTTP接口",
+            "接口自动化"
+        ],
+        "education_requirement": "本科",
+        "bonus_items": [
+            "Jmeter",
+            "性能测试",
+            "自动化测试",
+            "Docker"
+        ],
+        "responsibility_description": "负责后端接口的测试工作，设计和执行测试用例，进行接口功能测试、接口性能测试和接口安全测试，保障后端服务质量"
+    },
+    {
+        "job_title": "移动端测试工程师",
+        "skill_requirements": [
+            "APP测试",
+            "Appium",
+            "移动端测试",
+            "Python",
+            "UI测试",
+            "兼容性测试",
+            "弱网测试"
+        ],
+        "mandatory_skills": [
+            "移动端测试",
+            "APP测试"
+        ],
+        "preferred_skills": [
+            "Appium",
+            "自动化测试"
+        ],
+        "experience_requirement": 2.0,
+        "project_keywords": [
+            "移动应用",
+            "安卓测试",
+            "iOS测试",
+            "APP功能测试",
+            "移动自动化"
+        ],
+        "education_requirement": "本科",
+        "bonus_items": [
+            "性能测试",
+            "埋点测试",
+            "弱网测试",
+            "Monkey测试"
+        ],
+        "responsibility_description": "负责移动端APP的测试工作，包括功能测试、兼容性测试、性能测试等，保证APP质量，提升用户体验"
+    },
+    {
+        "job_title": "性能测试工程师",
+        "skill_requirements": [
+            "性能测试",
+            "Jmeter",
+            "LoadRunner",
+            "压力测试",
+            "性能调优",
+            "SQL",
+            "Linux",
+            "监控工具"
+        ],
+        "mandatory_skills": [
+            "性能测试",
+            "Jmeter"
+        ],
+        "preferred_skills": [
+            "性能调优",
+            "压力测试"
+        ],
+        "experience_requirement": 3.0,
+        "project_keywords": [
+            "性能测试",
+            "系统性能",
+            "负载测试",
+            "并发测试",
+            "性能瓶颈分析"
+        ],
+        "education_requirement": "本科",
+        "bonus_items": [
+            "监控工具",
+            "自动化性能测试",
+            "数据库优化",
+            "链路追踪"
+        ],
+        "responsibility_description": "负责系统性能测试工作，制定性能测试方案，执行性能测试，分析性能瓶颈并提出优化建议，保障系统稳定性和性能指标"
+    }
+]
